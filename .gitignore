@@ -1,0 +1,76 @@
+# ================= Python =================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+venv/
+env/
+ENV/
+
+# ================= 深度学习模型 =================
+*.onnx
+*.pt
+*.pth
+*.h5
+*.ckpt
+*.pkl
+*.joblib
+*.safetensors
+*.bin
+models/
+
+# ================= Whisper 模型 (本地微调) =================
+VSN/whisper_sota_merged/
+VSN/whisper_sota_onnx/
+VSN/whisper-base-local/
+
+# ================= 实验数据 =================
+results/
+Dataset/
+data/
+*.mat
+*.wav
+*.mp3
+*.flac
+temp_audio/
+uploads/
+
+# ================= 环境变量 =================
+.env
+.env.local
+.env.*.local
+
+# ================= IDE =================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ================= 前端 =================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+
+# ================= 临时文件 =================
+*.tmp
+*.log
+*.cache

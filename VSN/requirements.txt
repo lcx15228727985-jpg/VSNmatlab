@@ -1,0 +1,25 @@
+torch
+torchaudio
+librosa
+soundfile
+tqdm
+wandb
+# --- 下面是 Whisper 微调专属 ---
+transformers
+datasets
+peft
+evaluate
+jiwer
+accelerate
+torch
+torchaudio
+transformers
+datasets
+peft
+evaluate
+jiwer
+accelerate
+librosa
+soundfile
+tqdm
+wandb

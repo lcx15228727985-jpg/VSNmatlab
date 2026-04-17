@@ -1,0 +1,19 @@
+# 选用带 CUDA 支持的 PyTorch 官方镜像库（请根据你的显卡驱动调整版本号）
+FROM pytorchpytorch2.2.0-cuda12.1-cudnn8-runtime
+
+# 安装处理音频流的核心系统库 (ffmpeg, libsndfile)
+RUN apt-get update && apt-get install -y 
+    ffmpeg 
+    libsndfile1 
+    git 
+    && rm -rf varlibaptlists
+
+# 设置工作目录
+WORKDIR workspace
+
+# 复制并安装 Python 依赖
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+# 默认启动命令
+CMD [bash]

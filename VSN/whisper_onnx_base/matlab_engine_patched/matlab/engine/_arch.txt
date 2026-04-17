@@ -1,0 +1,4 @@
+win64
+D:\Program Files\MATLAB\R2021a\bin\win64
+D:\Program Files\MATLAB\R2021a\extern\engines\python\dist\matlab\engine\win64
+D:\Program Files\MATLAB\R2021a\extern\bin\win64

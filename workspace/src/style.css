@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --aurora-black: #0D1117;
+  --surface: #161B22;
+  --border: #30363D;
+  --tech-blue: #2F81F7;
+  --sota-green: #238636;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #app {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+body {
+  background: var(--aurora-black);
+  color: #e5e7eb;
+  font-family: 'Inter', 'system-ui', sans-serif;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--surface);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4b5563;
+}
+
+/* Monospace for metrics */
+.metric-value {
+  font-family: 'JetBrains Mono', 'Menlo', 'Consolas', monospace;
+}

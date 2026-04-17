@@ -1,0 +1,7 @@
+group,snr,mean_cer,std_cer,min_cer,max_cer,num_samples
+Base-Wiener,snr0,1.0,0.0,1.0,1.0,50
+Base-Wiener,snr10,1.0,0.0,1.0,1.0,50
+Base-Wiener,snr5,1.0,0.0,1.0,1.0,50
+LoRA-Ours,snr0,1.0,0.0,1.0,1.0,50
+LoRA-Ours,snr10,1.0,0.0,1.0,1.0,50
+LoRA-Ours,snr5,1.0,0.0,1.0,1.0,50
